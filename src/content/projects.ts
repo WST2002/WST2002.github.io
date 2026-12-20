@@ -43,10 +43,10 @@ export const featuredProjects: FeaturedProject[] = [
     glyph: "J",
     title: "Proof of Done for Jira — Done Only When the Tests Still Prove It",
     role: "Creator · Atlassian Codegeist 2026",
-    url: "github.com/WST2002/proof-of-done-jira",
+    url: "devpost.com/software/proof-of-done-for-jira",
     brand: "Proof of Done for Jira",
     description:
-      "A free, open-source Atlassian Forge app. Before a Jira work item can move to Done, it reads the GitHub or Bitbucket pull requests behind it and blocks the move if a test was skipped, deleted or loosened to turn CI green.",
+      "A free Atlassian Forge app. Before a Jira work item can move to Done, it reads the GitHub or Bitbucket pull requests behind it and blocks the move if a test was skipped, deleted or loosened to turn CI green.",
     tags: ["Atlassian Forge", "Jira", "Rovo", "MCP", "Bitbucket"],
     highlights: [
       "Shows the exact file, line and assertion before and after, plus a commit timeline that marks where CI turned green after a test was weakened.",
