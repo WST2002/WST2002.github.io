@@ -51,9 +51,9 @@ export const featuredProjects: FeaturedProject[] = [
     highlights: [
       "Shows the exact file, line and assertion before and after, plus a commit timeline that marks where CI turned green after a test was weakened.",
       "Rovo agent and MCP tools let people and AI agents ask \"is this really done?\" with Jira permissions applied; a Bitbucket merge check runs the same rules before merge.",
-      "Benchmark of 113 diffs: all 66 test shortcuts caught, none of the 47 honest changes flagged; none of 100 real merged pull requests blocked.",
+      "Benchmark of 414 diffs in many languages: all 233 test shortcuts caught, none of the 151 honest changes flagged; none of 160 real merged pull requests blocked.",
     ],
-    link: { label: "Demo video", href: "https://youtu.be/1SK-aSDd0xo" },
+    link: { label: "Demo video", href: "https://youtu.be/teJteSrzxrQ" },
     accent: { from: "#2684ff", to: "#36b37e" },
   },
   {
